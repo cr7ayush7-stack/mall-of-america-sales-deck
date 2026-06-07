@@ -1,73 +1,43 @@
-# React + TypeScript + Vite
+# Mall of America — Interactive Sales Deck
+### A Premium Browser-Based Presentation Tool
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![Live Demo](https://img.shields.io/badge/Live-Demo-gold?style=for-the-badge)](https://mall-of-america-sales-deck-gamma.vercel.app/)
 
-Currently, two official plugins are available:
+## 🏢 Project Overview
+This project is a high-end, interactive sales deck built for **Mall of America**. Unlike a standard website, this tool is designed as a cinematic, non-linear presentation experience to help the commercial team pitch to retail tenants, sponsors, and event partners.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+##  Live Experience
+**View the Live Deck:** [Mall of America Sales Deck](https://mall-of-america-sales-deck-gamma.vercel.app/
 
-## React Compiler
+##  Tech Stack
+- **Framework:** React 19 + TypeScript
+- **Bundler:** Vite
+- **Styling:** Tailwind CSS 3
+- **Animations:** Framer Motion
+- **Scrolling:** Lenis Smooth Scroll
+- **Deployment:** Vercel
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Key Features
+- **Cinematic Storytelling:** Video-first hero section and media-heavy transitions.
+- **Non-Linear Navigation:** A custom floating dot-navigation system allowing users to jump between sections.
+- **Micro-Interactions:** Custom gold-fill "water" effects on CTA buttons and elegant card hovers.
+- **Performance:** Optimized for smooth 60fps scrolling using Lenis.
+- **Brand Consistency:** A strict luxury aesthetic inspired by brands like Apple, Tesla, and Hermès.
 
-## Expanding the ESLint configuration
+## Design Philosophy
+- **Color Palette:** Near-black (`#0A0A0A`) with Gold (`#C9A84C`) accents.
+- **Typography:** Cormorant Garamond for editorial headings and *Inter* for clean body text.
+- **Strategy:** Focused on commercial conversion—driving leasing, sponsorship, and event bookings.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Project Structure
+- `src/components/`: Modular React components for each story beat.
+- `public/`: High-resolution local assets for reliable performance.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## AI Usage & Strategy
+I utilized Generative AI as a strategic tool to enhance my development workflow:
+- **Rapid Prototyping:** Used AI to brainstorm and iterate on Framer Motion animation logic.
+- **Content Strategy:** Leveraged AI to refine the sales-focused copywriting to ensure a professional business tone.
+- **Asset Sourcing:** Assisted in discovering high-quality imagery that aligned with the luxury brand aesthetic.
+- **Optimization:** Used AI for technical suggestions to ensure a performant and clean codebase.
+---
+*Developed as a technical assessment for Liat.ai.*
